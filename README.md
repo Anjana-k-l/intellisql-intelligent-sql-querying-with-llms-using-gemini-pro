@@ -35,6 +35,6 @@ streamlit run app.py
 
 
 ## 👨‍💻 Author
-- **Name**: V Karthik
+- **Name**: ANJANA KATIKAM LAKSHMANNAGARI
 - **Role**: AI/Python Intern
 - **Project**: IntelliSQL (LLM-based SQL Generator)
