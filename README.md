@@ -16,8 +16,8 @@ IntelliSQL is a generative AI application that transforms natural language quest
 ## 📋 Setup Instructions
 1. **Clone the repository**:
    ```bash
-   git clone [https://github.com/VKarthik18/IntelliSQL.git](https://github.com/VKarthik18/IntelliSQL.git)
-   
+   [git clone [https://github.com/VKarthik18/IntelliSQL.git](https://github.com/VKarthik18/IntelliSQL.git)
+   ](https://github.com/Anjana-k-l/intellisql-intelligent-sql-querying-with-llms-using-gemini-pro.git)
 Install dependencies:
 
 pip install -r requirements.txt
